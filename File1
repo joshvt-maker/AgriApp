@@ -1,0 +1,549 @@
+import React from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { 
+  Sprout, 
+  MessageCircle, 
+  TrendingUp, 
+  Users, 
+  MapPin, 
+  CloudRain,
+  Calculator,
+  Smartphone,
+  CheckCircle,
+  ArrowRight,
+  Star,
+  Shield,
+  Zap,
+  BarChart3
+} from "lucide-react";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <nav className="bg-white border-b border-green-100 sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center h-16">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 bg-gradient-to-r from-green-600 to-emerald-600 rounded-xl flex items-center justify-center">
+                <Sprout className="w-6 h-6 text-white" />
+              </div>
+              <div>
+                <h1 className="text-xl font-bold text-gray-900">AgriCoach</h1>
+                <p className="text-xs text-green-600 font-medium">Smart Farming Intelligence</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <Button variant="ghost" className="text-gray-600 hover:text-green-600">
+                How It Works
+              </Button>
+              <Button variant="ghost" className="text-gray-600 hover:text-green-600">
+                Pricing
+              </Button>
+              <Button className="bg-green-600 hover:bg-green-700 text-white">
+                Get Started
+              </Button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-green-50 via-emerald-50 to-white py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <Badge className="bg-green-100 text-green-800 border-green-200 mb-6">
+                🌱 Powered by Community Data & AI
+              </Badge>
+              <h1 className="text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                Your Personal
+                <span className="text-green-600"> Agronomy Expert</span>
+                <br />
+                in Your Pocket
+              </h1>
+              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+                Get instant, data-driven recommendations for what to plant, when to fertilize, and how to maximize your harvest. Share your field data and reduce your subscription costs.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 mb-8">
+                <Button size="lg" className="bg-green-600 hover:bg-green-700 text-lg px-8">
+                  Start Free Trial
+                  <ArrowRight className="w-5 h-5 ml-2" />
+                </Button>
+                <Button variant="outline" size="lg" className="text-lg px-8 border-green-200 hover:bg-green-50">
+                  Watch Demo
+                </Button>
+              </div>
+              <div className="flex items-center gap-8 text-sm text-gray-500">
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="w-4 h-4 text-green-500" />
+                  <span>No credit card required</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle className="w-4 h-4 text-green-500" />
+                  <span>Works offline via SMS</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="bg-white rounded-3xl shadow-2xl p-8 transform rotate-3">
+                <div className="bg-green-50 rounded-2xl p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <MessageCircle className="w-8 h-8 text-green-600" />
+                    <div>
+                      <h3 className="font-semibold text-gray-900">AgriCoach Chat</h3>
+                      <p className="text-sm text-gray-500">Field 3 • Tomato Season</p>
+                    </div>
+                  </div>
+                  <div className="space-y-4">
+                    <div className="bg-gray-100 rounded-lg p-3 text-sm">
+                      "Can I plant tomatoes in Field 3 next week?"
+                    </div>
+                    <div className="bg-green-600 text-white rounded-lg p-3 text-sm">
+                      <p className="mb-2">✅ **Yes, ideal timing!** Your soil pH (5.8) and forecast temps (12-26°C) are perfect for tomatoes.</p>
+                      <p className="mb-2">**Recommendations:**</p>
+                      <p className="text-xs opacity-90">• Plant Sept 20-25 for best results<br/>• Apply 40-50 kg/ha N this week<br/>• Expected yield: 3.2-4.1 t/ha</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute -bottom-6 -left-6 bg-orange-100 rounded-2xl p-4 shadow-lg">
+                <div className="flex items-center gap-2 text-sm">
+                  <TrendingUp className="w-4 h-4 text-orange-600" />
+                  <span className="font-medium text-orange-800">+180 data points this month</span>
+                </div>
+                <p className="text-xs text-orange-600 mt-1">$18 credit earned</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Everything You Need to Farm Smarter
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Combine the wisdom of thousands of farmers with AI-powered insights, weather data, and personalized recommendations for your specific fields.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <MessageCircle className="w-8 h-8 text-green-600" />
+                </div>
+                <CardTitle className="text-xl">AI Chat Assistant</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <p className="text-gray-600">Ask questions about your crops, get instant answers based on your field data, weather, and community insights.</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <CloudRain className="w-8 h-8 text-blue-600" />
+                </div>
+                <CardTitle className="text-xl">Weather Intelligence</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <p className="text-gray-600">14-day forecasts, growing degree days, irrigation recommendations, and frost risk alerts for your exact location.</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <Calculator className="w-8 h-8 text-orange-600" />
+                </div>
+                <CardTitle className="text-xl">Smart Calculators</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <p className="text-gray-600">Fertilizer rates, irrigation timing, pest thresholds, and yield predictions tailored to your soil and conditions.</p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader className="text-center pb-4">
+                <div className="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-purple-600" />
+                </div>
+                <CardTitle className="text-xl">Community Data</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <p className="text-gray-600">Learn from thousands of farmers in similar conditions. Share data, earn credits, and grow together.</p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* How It Works */}
+      <section className="py-20 bg-green-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              How AgriCoach Works
+            </h2>
+            <p className="text-xl text-gray-600">
+              Three simple steps to smarter farming
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-12">
+            <div className="text-center">
+              <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <MapPin className="w-10 h-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">1. Add Your Fields</h3>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Map your fields, record soil data, and tell us what you're growing. The more details you share, the better your recommendations.
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Smartphone className="w-10 h-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">2. Chat & Get Insights</h3>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Ask questions via chat, SMS, or WhatsApp. Get instant recommendations for planting, fertilizing, pest control, and harvesting.
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-20 h-20 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <TrendingUp className="w-10 h-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">3. Share Data, Earn Credits</h3>
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Log your activities and yields. Every data point you share earns credits that reduce your subscription cost.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Simple, Fair Pricing
+            </h2>
+            <p className="text-xl text-gray-600">
+              Pay with money or data - you choose. The more you contribute, the less you pay.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <Card className="border-2 border-gray-200">
+              <CardHeader className="text-center pb-4">
+                <CardTitle className="text-2xl">Free</CardTitle>
+                <div className="text-4xl font-bold text-gray-900 mt-2">$0</div>
+                <p className="text-gray-500">per month</p>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>1 field</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>7-day weather forecast</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Basic chat questions</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Community insights</span>
+                  </div>
+                </div>
+                <Button variant="outline" className="w-full mt-6">
+                  Get Started
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 border-green-500 relative">
+              <Badge className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-green-500 text-white">
+                Most Popular
+              </Badge>
+              <CardHeader className="text-center pb-4">
+                <CardTitle className="text-2xl">Basic</CardTitle>
+                <div className="text-4xl font-bold text-gray-900 mt-2">$15</div>
+                <p className="text-gray-500">per month</p>
+                <p className="text-sm text-green-600 font-medium">Or pay with 1,500 data points</p>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Up to 5 fields</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>14-day weather forecast</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Full AI chat access</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>PDF recommendations</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>SMS/WhatsApp alerts</span>
+                  </div>
+                </div>
+                <Button className="w-full mt-6 bg-green-600 hover:bg-green-700">
+                  Choose Basic
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 border-gray-200">
+              <CardHeader className="text-center pb-4">
+                <CardTitle className="text-2xl">Pro</CardTitle>
+                <div className="text-4xl font-bold text-gray-900 mt-2">$45</div>
+                <p className="text-gray-500">per month</p>
+                <p className="text-sm text-green-600 font-medium">Or pay with 4,500 data points</p>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Unlimited fields</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Seasonal forecasts</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Priority support</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Market price alerts</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>Advanced analytics</span>
+                  </div>
+                </div>
+                <Button variant="outline" className="w-full mt-6">
+                  Choose Pro
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="text-center mt-12">
+            <p className="text-gray-600 text-lg">
+              💡 <strong>Data Credits:</strong> Every field record, yield report, and photo you share earns points that reduce your bill. High-quality data from underrepresented regions earns bonus credits.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Social Proof */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Trusted by Farmers Worldwide
+            </h2>
+            <p className="text-xl text-gray-600">
+              Join thousands of farmers already improving their yields with AgriCoach
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-4 gap-8 mb-16">
+            <div className="text-center">
+              <div className="text-4xl font-bold text-green-600">12,000+</div>
+              <p className="text-gray-600 mt-2">Active Farmers</p>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-green-600">45,000</div>
+              <p className="text-gray-600 mt-2">Fields Mapped</p>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-green-600">2.3M</div>
+              <p className="text-gray-600 mt-2">Data Points Shared</p>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-green-600">18%</div>
+              <p className="text-gray-600 mt-2">Avg. Yield Increase</p>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            <Card className="bg-white">
+              <CardContent className="p-6">
+                <div className="flex items-center gap-1 mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-gray-600 mb-4">
+                  "AgriCoach saved me from a major pest outbreak. The early warning gave me time to act before it spread to my entire tomato crop."
+                </p>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                    <span className="text-green-600 font-semibold">MK</span>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">Maria Kimani</p>
+                    <p className="text-sm text-gray-500">Tomato Farmer, Kenya</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-white">
+              <CardContent className="p-6">
+                <div className="flex items-center gap-1 mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-gray-600 mb-4">
+                  "The fertilizer recommendations increased my maize yield by 25% while actually reducing my input costs. Amazing!"
+                </p>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                    <span className="text-green-600 font-semibold">JN</span>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">João Nascimento</p>
+                    <p className="text-sm text-gray-500">Maize Farmer, Brazil</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-white">
+              <CardContent className="p-6">
+                <div className="flex items-center gap-1 mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-gray-600 mb-4">
+                  "I love that I can share my data and get credits. It feels like a true partnership with other farmers in my community."
+                </p>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                    <span className="text-green-600 font-semibold">RP</span>
+                  </div>
+                  <div>
+                    <p className="font-semibold text-gray-900">Raj Patel</p>
+                    <p className="text-sm text-gray-500">Vegetable Farmer, India</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-600">
+        <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-bold text-white mb-6">
+            Ready to Farm Smarter?
+          </h2>
+          <p className="text-xl text-green-100 mb-8">
+            Join thousands of farmers using AI and community data to increase yields and reduce costs. Start your free trial today.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100 text-lg px-8">
+              Start Free Trial
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Button>
+            <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-green-600 text-lg px-8">
+              Schedule Demo
+            </Button>
+          </div>
+          <p className="text-green-100 text-sm mt-6">
+            No credit card required • SMS/WhatsApp support • Works offline
+          </p>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-4 gap-8">
+            <div>
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-gradient-to-r from-green-600 to-emerald-600 rounded-xl flex items-center justify-center">
+                  <Sprout className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <h1 className="text-xl font-bold text-white">AgriCoach</h1>
+                  <p className="text-xs text-green-400 font-medium">Smart Farming Intelligence</p>
+                </div>
+              </div>
+              <p className="text-gray-400 mb-4">
+                Empowering farmers with AI-driven insights and community knowledge to grow more with less.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white mb-4">Product</h3>
+              <ul className="space-y-2 text-gray-400">
+                <li><a href="#" className="hover:text-green-400">Features</a></li>
+                <li><a href="#" className="hover:text-green-400">Pricing</a></li>
+                <li><a href="#" className="hover:text-green-400">Mobile App</a></li>
+                <li><a href="#" className="hover:text-green-400">API</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white mb-4">Support</h3>
+              <ul className="space-y-2 text-gray-400">
+                <li><a href="#" className="hover:text-green-400">Help Center</a></li>
+                <li><a href="#" className="hover:text-green-400">Contact Us</a></li>
+                <li><a href="#" className="hover:text-green-400">Community</a></li>
+                <li><a href="#" className="hover:text-green-400">Training</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-white mb-4">Company</h3>
+              <ul className="space-y-2 text-gray-400">
+                <li><a href="#" className="hover:text-green-400">About</a></li>
+                <li><a href="#" className="hover:text-green-400">Blog</a></li>
+                <li><a href="#" className="hover:text-green-400">Careers</a></li>
+                <li><a href="#" className="hover:text-green-400">Privacy</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center">
+            <p className="text-gray-400">© 2024 AgriCoach. All rights reserved.</p>
+            <div className="flex items-center gap-6 mt-4 sm:mt-0">
+              <a href="#" className="text-gray-400 hover:text-green-400">Privacy Policy</a>
+              <a href="#" className="text-gray-400 hover:text-green-400">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
